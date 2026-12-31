@@ -1,0 +1,320 @@
+Hina Public License 1.0
+
+This License is published in Simplified Chinese, Traditional Chinese and
+English. The three texts have equal effect.
+
+
+Preamble
+
+This License is a general public license. Any person holding copyright in
+a Work may use this License to release that Work, whether or not that
+licensor is the Publisher of this License.
+
+
+Article 1  Definitions
+
+1.1  "This License" means the text of this document, Hina Public License
+1.0, in its Simplified Chinese, Traditional Chinese and English versions.
+
+1.2  "Publisher" means Hina, being the publisher of this License and the
+owner of copyright in the text of this License.
+
+1.3  "Licensor" means any person who uses this License to release a Work.
+The Licensor may be the Publisher or any third party.
+
+1.4  "Work" means any or all of the following copyrightable results
+released by the Licensor under this License: software and source code;
+hardware designs; documentation of the foregoing software or hardware
+designs.
+
+1.5  "Source Code" means the preferred form of the Work for making
+modifications to it, including source code files, build scripts,
+interface definitions, compilation parameters, and, for hardware designs,
+all source files listed in Article 4.2.
+
+1.6  "Object Code" means any form of the Work resulting from compilation,
+assembly or other transformation of the Source Code.
+
+1.7  "Modification" means any act of copying, adapting, translating,
+merging or modifying the Work, or otherwise creating a Derivative Work
+based on the Work, but does not include merely copying or distributing
+unmodified copies of the Work.
+
+1.8  "Derivative Work" means a copyrightable result created on the basis
+of the Work or any part of it, including any modified version.
+
+1.9  "Distribution" means any act of making the Work or copies of it
+available to a third party by any means, including sale, lease, gift and
+network transmission.
+
+1.10  "Contributor" means the Licensor and any person who has contributed
+copyrightable content to the Work.
+
+1.11  "File" means a discrete unit of the Work, in the form of a source
+code file, a documentation file or a hardware design source file.
+
+1.12  "Literary Work" means an original work expressed in words, including
+novels, poetry, essays, criticism and scripts, but excluding
+Documentation.
+
+1.13  "Documentation" means textual material describing the functions,
+structure, interfaces or usage of software or hardware designs.
+
+
+Article 2  Copyright Licence
+
+2.1  Subject to compliance with this License, the Licensor hereby grants
+to every person receiving a copy of the Work a worldwide, royalty-free,
+non-exclusive, irrevocable copyright licence to: reproduce and distribute
+unmodified copies of the Work; modify the Work and create Derivative
+Works; and distribute Derivative Works.
+
+2.2  The grant in the preceding paragraph is subject to Article 8.
+
+2.3  This License grants no trademark right, trade name right or other
+commercial designation right. Without the written consent of the
+Licensor, neither the name nor the logo of the Licensor or the Publisher
+may be used to endorse any Derivative Work.
+
+
+Article 3  Distribution Obligations
+
+3.1  When distributing the Work or a Derivative Work in any form, the
+distributor must: include the complete text of this License; retain all
+copyright notices, licence notices and disclaimers in the Work; provide
+the complete Source Code of the parts distributed, including all
+modifications made to them, in the preferred form defined in Article 1.5;
+and, where Object Code is distributed, provide the corresponding complete
+Source Code or a written offer to provide the corresponding Source Code
+free of charge to any third party for three years from the date of that
+distribution.
+
+3.2  Where any File in the Work is modified, the modified version of that
+File must be released under this License.
+
+3.3  New Files in a Derivative Work that contain no copyrightable content
+of the original Work may be released by their authors under any terms,
+including proprietary terms.
+
+3.4  A Derivative Work composed of multiple Files may be, as a whole, a
+collection of Files governed by different licences, provided that the
+Files of the original Work remain subject to this License after
+modification.
+
+3.5  When distributing a Derivative Work, the distributor must state
+prominently, in the README, Documentation or project homepage of the
+Derivative Work, that "This work is derived from [name of original work]
+(Hina Public License 1.0)", together with an accessible link to the
+original project, and must describe the principal modifications made to
+the original Work.
+
+3.6  No person may use the name of the Licensor or the Publisher to make
+any express or implied endorsement, certification, recommendation or
+suggestion of licence for any Derivative Work.
+
+3.7  The Documentation of the Work is governed by the same terms as this
+License. The distribution, modification and redistribution of the
+Documentation of software or hardware designs released under this License
+are governed by Articles 3.1 to 3.6.
+
+
+Article 4  Special Provisions for Hardware Designs
+
+4.1  Where a hardware design is released under this License and any person
+makes available to a third party, by sale, lease or other commercial
+means, a physical product manufactured on the basis of that design, that
+person must also make available to that third party the complete design
+files of the hardware design, at a charge not exceeding the reasonable
+cost of reproduction.
+
+4.2  The complete design files referred to in the preceding paragraph
+consist of the following four categories and no others: hardware
+description language source files; schematics; PCB layout files and
+Gerber files; and the bill of materials.
+
+4.3  The files referred to in the preceding paragraph shall be provided in
+editable, industry-standard formats; where an editable format is
+genuinely unavailable, a format readable by generally available tools
+shall be provided.
+
+
+Article 5  Patent Licence
+
+5.1  Each Contributor hereby grants to every person receiving a copy of
+the Work a worldwide, royalty-free, non-exclusive patent licence to make,
+use, sell, offer for sale and import the Work as contributed by that
+Contributor, limited to patent claims necessarily infringed by the
+content contributed by that Contributor.
+
+5.2  If any party institutes patent litigation against a Contributor,
+including by way of counterclaim or cross-claim in a lawsuit, alleging
+that the Work constitutes direct or contributory patent infringement,
+then the patent licence and copyright licence granted to that party under
+this License with respect to that contribution shall terminate as of the
+date such litigation is filed.
+
+5.3  This License grants no right to use the name, trademark or
+commercial designation of any Contributor.
+
+
+Article 6  Compatibility with GNU GPL
+
+6.1  A Work under this License may be combined with code under the GNU
+General Public License version 3 into a single work. In that case the
+combined work may be distributed as a whole under the GNU General Public
+License version 3, provided that the part of the Work originally released
+under this License shall also be made available to recipients under this
+License in complete Source Code form, and recipients shall continue to
+enjoy the rights granted by Article 2 with respect to that part.
+
+6.2  Other than the GNU General Public License version 3, this License
+establishes no compatibility relationship with any other licence. A
+person combining the Work with code under another licence must
+independently ensure compliance with that other licence.
+
+6.3  This License provides no compatibility grant of any kind to
+proprietary software, whether by linking, embedding or otherwise.
+
+
+Article 7  Modification and Versioning of this Licence
+
+7.1  The text of this License is itself published as open source and may
+be copied, distributed and adopted verbatim by anyone.
+
+7.2  Any person who modifies the text of this License and publishes it
+must first obtain the written consent of the Publisher.
+
+7.3  No modified version of this License may use the name Hina, Hina
+Public License, HPL or any name containing Hina, nor may it imply in any
+way that it is endorsed by the Publisher.
+
+7.4  New versions of this License, such as HPL-1.1 or HPL-2.0, may be
+published only by the Publisher in the name of Hina. No person other than
+the Publisher may publish a new version of this License.
+
+7.5  When adopting this License, the Licensor may designate in the notice
+of the Work "this License, version 1.0 or any later version". Where such
+a designation is made, recipients may elect to use the Work under a
+later version after the Publisher publishes one.
+
+
+Article 8  Termination and Cure
+
+8.1  Any party that breaches any provision of this License automatically
+loses the rights granted under this License, without further notice.
+
+8.2  A party in first breach that cures the breach and gives adequate
+assurance of future performance within thirty days after receiving notice
+of breach from the Licensor shall automatically have the rights granted
+under this License restored. This paragraph does not apply to a second
+breach by the same party.
+
+8.3  Even where the rights of a party are terminated under this Article,
+the rights of downstream recipients who have obtained copies of the Work
+or of Derivative Works from that party shall not be affected, except
+where such a downstream recipient had actual knowledge of the breach at
+the time of obtaining the copy, or is itself in breach.
+
+8.4  Termination of this License does not affect the validity of any
+distribution lawfully completed before termination.
+
+
+Article 9  Force Majeure
+
+9.1  Where a party is unable to perform an obligation under this License
+by reason of force majeure, including but not limited to natural
+disaster, war, governmental act, epidemic or network outage, being
+circumstances that are unforeseeable, unavoidable and insurmountable,
+that party shall not be liable for breach, but shall notify the relevant
+parties within a reasonable time and resume performance once the force
+majeure has ceased.
+
+9.2  Force majeure does not affect the application of Article 8.
+
+
+Article 10  Export Control
+
+10.1  This License grants no right to export, re-export or transfer any
+technology, software or encryption software subject to export control
+laws or international sanctions.
+
+10.2  Distributors must independently ensure that their distribution
+complies with applicable export control and sanctions laws, including but
+not limited to those of the People's Republic of China and other
+relevant jurisdictions.
+
+10.3  This Article does not limit the grant in Article 2, nor does it
+diminish any obligation of any party under applicable law.
+
+
+Article 11  Textual Authority
+
+11.1  This License is published in Simplified Chinese, Traditional
+Chinese and English. The three texts have equal effect.
+
+11.2  The Simplified Chinese and Traditional Chinese texts are regarded
+as two written forms of a single text and shall be interpreted
+consistently.
+
+11.3  In the event of ambiguity or conflict among the three texts, the
+Simplified Chinese text shall prevail.
+
+11.4  The English text is a translation.
+
+
+Article 12  Governing Law and Dispute Resolution
+
+12.1  The formation, validity, interpretation, performance and dispute
+resolution of this License are governed by the laws of the People's
+Republic of China, excluding its conflict-of-laws rules.
+
+12.2  Any dispute arising out of or in connection with this License shall
+first be resolved through friendly negotiation. Failing such
+negotiation, either party may bring an action before a people's court of
+competent jurisdiction within the People's Republic of China.
+
+
+Article 13  Disclaimer of Warranty
+
+13.1  The Work under this License is provided "as is", without warranty
+of any kind, express or implied, including but not limited to warranties
+of merchantability, fitness for a particular purpose and
+non-infringement.
+
+13.2  To the maximum extent permitted by applicable law, neither the
+Licensor nor any Contributor shall be liable for any damage arising from
+the use of or inability to use the Work, including direct, indirect,
+incidental, special, punitive damages or loss of profits.
+
+13.3  Some jurisdictions do not allow the exclusion or limitation of
+implied warranties or incidental damages, so the above limitations may
+not apply in those jurisdictions.
+
+
+Article 14  Special Provisions for Literary Works
+
+14.1  This Article applies to Works designated by the Licensor as
+Literary Works.
+
+14.2  With respect to Literary Works, this Article replaces Article 3,
+and the remaining provisions of this License continue to apply.
+
+14.3  Subject to compliance with this Article, the Licensor grants to
+every person receiving a copy of the Work a worldwide, royalty-free,
+non-exclusive, irrevocable copyright licence to reproduce, modify,
+translate, compile, adapt and distribute the Work and Derivative Works of
+it, including for commercial purposes.
+
+14.4  When distributing a Literary Work or a Derivative Work of it, the
+distributor must retain the copyright notices in the Work, state the
+title and author of the original Work and the terms applied, namely the
+Hina Public License 1.0 Special Provisions for Literary Works, and
+describe the modifications made.
+
+14.5  No person may use the name of the Licensor or the Publisher to
+endorse, certify or recommend any Derivative Work.
+
+14.6  Documentation is not governed by this Article and remains subject
+to Article 3.7.
+
+14.7  Article 4 does not apply to Literary Works.
